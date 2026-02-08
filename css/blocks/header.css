@@ -1,0 +1,170 @@
+.header {}
+
+.header__wrapper {
+    display: flex;
+    padding: 34px 0;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+.header__logo {
+    margin-right: 80px;
+
+}
+
+
+
+
+
+.header__list {
+    display: flex;
+    gap: 58.75px;
+
+}
+
+
+
+
+
+.header__list-link {
+    outline: none;
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--black);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+
+.header__list-link:focus-visible {
+    background: var(--primary-light);
+    color: var(--white);
+    padding: 4px 10px;
+
+
+}
+
+.header__list-link:hover:not(:focus) {
+    color: var(--primary);
+
+
+}
+
+.header__list-link:active {
+    color: var(--primary-shade);
+
+
+}
+
+
+
+.header__search {
+
+    margin-left: auto;
+}
+
+@media (max-width:1024px) {
+
+    .header {
+        position: relative;
+    }
+
+    .header__logo {
+        order: 1;
+        width: 112px;
+    }
+
+    .header__search {
+        order: 2;
+    }
+
+    .header__nav {
+        order: 3;
+        margin-top: 47px;
+        width: 100%;
+        overflow: auto;
+    }
+
+    .header__nav::before {
+        content: "";
+        background-color: var(--light-color);
+        width: 100%;
+        height: 1px;
+        position: absolute;
+        bottom: 8px;
+        left: 0;
+    }
+
+    .header__nav::after {
+        content: "";
+        background-color: var(--light-color);
+        width: 100%;
+        height: 1px;
+        position: absolute;
+        bottom: 70px;
+        left: 0;
+    }
+
+    .header__wrapper {
+        padding: 26px 0;
+    }
+
+
+    .header__list {
+
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header__list-link {
+        font-weight: 400;
+        font-size: 16px;
+        color: var(--black);
+    }
+
+    .header__list {
+
+        gap: 54px;
+    }
+
+
+    .header__nav::after {
+        bottom: 66px;
+
+    }
+
+
+}
+
+@media (max-width: 576px) {
+
+    .header__logo {
+        width: 87px;
+
+    }
+
+
+    .header__wrapper {
+        padding: 14px 0;
+    }
+
+    .header__list {
+        gap: 25px;
+    }
+
+    .header__nav {
+        margin-top: 27px;
+    }
+
+    .header__nav::before {
+        bottom: 0;
+    }
+
+    .header__nav::after {
+        bottom: 47px;
+    }
+
+}
